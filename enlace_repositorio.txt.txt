@@ -1,0 +1,7 @@
+REPOSITORIO GITHUB - BEAUTY STYLE JDBC
+
+Nombre del repositorio:
+Beauty-Style-JDBC
+
+Enlace del repositorio:
+https://github.com/KarolTorres19/Beauty-Style-JDBC
